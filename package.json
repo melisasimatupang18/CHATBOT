@@ -1,0 +1,43 @@
+{
+  "name": "bappedalitbang-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BAPPEDALITBANG ASSISTANT - Smart Chatbot & File-Based RAG Knowledge Assistant built with Next.js, Gemini API, and TypeScript",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "kb:extract": "tsx scripts/extract-documents.ts",
+    "kb:validate": "tsx scripts/validate-knowledge-base.ts",
+    "kb:build": "tsx scripts/build-knowledge-base.ts",
+    "kb:build:public": "tsx scripts/build-knowledge-base.ts --public-only",
+    "test": "tsx --test tests/unit.test.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "exceljs": "^4.4.0",
+    "lucide-react": "^0.511.0",
+    "mammoth": "^1.9.1",
+    "next": "^15.3.3",
+    "pdf-parse": "^1.1.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.3.1",
+    "@tailwindcss/postcss": "^4.1.7",
+    "@types/node": "^22.15.0",
+    "@types/pdf-parse": "^1.1.4",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "dotenv": "^16.5.0",
+    "eslint": "^9.26.0",
+    "eslint-config-next": "^15.3.3",
+    "tailwindcss": "^4.1.7",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
